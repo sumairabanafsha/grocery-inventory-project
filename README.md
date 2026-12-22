@@ -1,1 +1,1 @@
-# grocery-inventory-project
+A practice project on grocery inventory planning, built with AI assistance using simulated data. It uses SQL and Python (pandas) to look at supplier fill rates, causes of short deliveries, safety stock, reorder points and min/max levels for 10 items. Open the .ipynb file to see the code and results.
